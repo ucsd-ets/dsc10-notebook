@@ -1,5 +1,7 @@
 name: Build notebook
 on:
+  schedule:
+    - cron: "0 8 * * *" # Daily at 08:00 UTC
   push:
   workflow_dispatch:
 
