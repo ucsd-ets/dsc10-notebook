@@ -7,6 +7,7 @@ ENV GEMINI_API_KEY=$GEMINI_API_KEY
 COPY build-constraints.txt /tmp/build-constraints.txt
 RUN uv pip install --system \
   --build-constraints /tmp/build-constraints.txt \
+  jupyterlab==4.4.9 \
   rise==5.7.1 \
   babypandas==1.0.0 \
   plotly==6.5.0 \
