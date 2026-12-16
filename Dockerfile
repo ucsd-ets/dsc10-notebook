@@ -1,9 +1,6 @@
 ARG BASE_CONTAINER=ghcr.io/ucsd-ets/datascience-notebook:2025.3-datascience-uv
 FROM $BASE_CONTAINER
 
-ARG GEMINI_API_KEY
-ENV GEMINI_API_KEY=$GEMINI_API_KEY
-
 COPY build-constraints.txt /tmp/build-constraints.txt
 RUN uv pip install --system \
   --build-constraints /tmp/build-constraints.txt \
@@ -14,4 +11,4 @@ RUN uv pip install --system \
   pandas-tutor==2.1.0.dev1 \
   otter-grader==6.1.6 \
   wordcloud==1.9.4 \
-  git+https://github.com/dstl-lab/dsc10-tutor-jlab.git@chatsight-dashboard
+  git+https://github.com/dstl-lab/dsc10-tutor-jlab.git@6854bc4c24f94d96209331a2094e4b5179e76f51
